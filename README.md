@@ -83,3 +83,5 @@ npm run dev
 ## Dependencies
 
 This project uses current major versions of the main packages, including Express 5, EJS 5, Mongoose 9, Passport 0.7, and Bootstrap 5.
+
+Test note.
